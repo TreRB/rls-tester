@@ -1,0 +1,48 @@
+{
+  "swagger": "2.0",
+  "info": { "title": "PostgREST API", "version": "1.0.0" },
+  "host": "xyz.supabase.co",
+  "basePath": "/rest/v1",
+  "schemes": ["https"],
+  "paths": {
+    "/": {},
+    "/profiles": {},
+    "/posts": {},
+    "/comments": {},
+    "/invoices": {}
+  },
+  "definitions": {
+    "profiles": {
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "email": { "type": "string" },
+        "full_name": { "type": "string" }
+      }
+    },
+    "posts": {
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "user_id": { "type": "string" },
+        "body": { "type": "string" }
+      }
+    },
+    "comments": {
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "owner_id": { "type": "string" },
+        "body": { "type": "string" }
+      }
+    },
+    "invoices": {
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "org_id": { "type": "string" },
+        "amount_cents": { "type": "integer" }
+      }
+    }
+  }
+}

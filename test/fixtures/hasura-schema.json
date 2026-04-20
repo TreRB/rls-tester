@@ -1,0 +1,20 @@
+{
+  "data": {
+    "__schema": {
+      "queryType": { "name": "query_root" },
+      "types": [
+        {
+          "name": "query_root",
+          "kind": "OBJECT",
+          "fields": [
+            { "name": "profiles", "type": { "name": null, "kind": "LIST", "ofType": { "name": "profiles", "kind": "OBJECT" } } },
+            { "name": "profiles_aggregate", "type": { "name": "profiles_aggregate", "kind": "OBJECT", "ofType": null } },
+            { "name": "profiles_by_pk", "type": { "name": "profiles", "kind": "OBJECT", "ofType": null } },
+            { "name": "posts", "type": { "name": null, "kind": "LIST", "ofType": { "name": "posts", "kind": "OBJECT" } } },
+            { "name": "__type", "type": { "name": "__Type", "kind": "OBJECT", "ofType": null } }
+          ]
+        }
+      ]
+    }
+  }
+}

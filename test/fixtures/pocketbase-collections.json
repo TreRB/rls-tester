@@ -1,0 +1,35 @@
+{
+  "page": 1,
+  "perPage": 500,
+  "totalItems": 3,
+  "totalPages": 1,
+  "items": [
+    {
+      "id": "col1",
+      "name": "profiles",
+      "type": "base",
+      "schema": [
+        { "name": "email", "type": "email" },
+        { "name": "full_name", "type": "text" }
+      ]
+    },
+    {
+      "id": "col2",
+      "name": "posts",
+      "type": "base",
+      "schema": [
+        { "name": "user", "type": "relation" },
+        { "name": "body", "type": "text" }
+      ]
+    },
+    {
+      "id": "col3",
+      "name": "comments",
+      "type": "base",
+      "schema": [
+        { "name": "user", "type": "relation" },
+        { "name": "body", "type": "text" }
+      ]
+    }
+  ]
+}
